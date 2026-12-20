@@ -23,7 +23,7 @@ I'm a graduate student at Northwestern University with a background in applied m
 
 #### [Chicago Air Quality Analytics](https://github.com/zhenglin0619/chicago-air-quality-analysis) · [Live Demo](https://chicago-air-quality-analysis.streamlit.app/)
 
-Extended an end-to-end data pipeline to analyze **10,777 hourly PM2.5 measurements** across five Chicago-area monitoring stations. Applied moving-block bootstrap and coverage sensitivity analysis, identifying a reversal in station rankings under stricter data completeness requirements. Deployed an interactive Streamlit dashboard for public exploration.
+Extended an end-to-end data pipeline to analyze **10,777 hourly PM2.5 measurements** across five Chicago-area monitoring stations. Applied moving-block bootstrap and coverage sensitivity analysis, finding that two stations switched rankings under stricter completeness requirements. Deployed an interactive Streamlit dashboard for public exploration.
 
 **Tech:** Python · SQL · Apache Airflow · Docker · Streamlit · GitHub Actions
 
