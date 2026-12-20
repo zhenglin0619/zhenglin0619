@@ -47,18 +47,6 @@ Developed and deployed a full-stack travel application featuring structured data
 
 ---
 
-### Industry Experience Highlights
-
-**Blockfish** · Data Science Analytics Intern
-
-Built PostgreSQL-based reporting workflows for GPU rental operations and analyzed utilization across **24 GPUs**, reducing manual reporting time by **50%**.
-
-**Chongqing Wangyi Air Tickets Services** · Data Analyst Intern
-
-Developed a reusable Python ETL pipeline integrating **five data sources**, reducing manual data preparation time by **70%** and supporting flight-delay risk estimation for **5,000–8,000 daily tickets**.
-
----
-
 ### Tech Stack
 
 <p align="center">
